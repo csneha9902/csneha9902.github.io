@@ -14,7 +14,7 @@ Live URL: https://csneha9902.github.io
 Each repository's evidence slots live in `src/data/portfolioData.ts` (`evidenceSlots`). To attach captured screenshots permanently:
 1. Place PNGs in `public/evidence/<filename>.png`
 2. Add `imageSrc: '/evidence/<filename>.png'` to the corresponding slot in `src/data/portfolioData.ts`
-3. Push to `main` — GitHub Actions automatically rebuilds and updates `https://csneha9902.github.io`.
+3. Push to `source` — GitHub Actions automatically rebuilds and publishes the production bundle onto `main` for `https://csneha9902.github.io`.
 
 ## Local Development
 ```bash
